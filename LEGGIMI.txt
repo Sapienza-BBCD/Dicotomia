@@ -1,3 +1,1 @@
-Dicotomia 2.0 – versione 1.2
-Autore: Claudio Chimenti
-Aprire index.html per la prova locale. Copiare tutti i file nella radice del repository e fare commit e push. Dopo la pubblicazione riaprire online la PWA per aggiornare la cache. Crediti fotografici e bibliografia da completare.
+Dicotomia 2.0 v1.3. Copiare tutti i file nella radice del repository. Il nuovo service worker scarica una versione completa prima di attivarla; chiudere tutte le finestre della vecchia app se il primo aggiornamento resta in attesa. Schede scientifiche preliminari da revisionare; chiave originale invariata.
