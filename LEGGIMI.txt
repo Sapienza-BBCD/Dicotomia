@@ -1,0 +1,1 @@
+Aprire index.html per una prova locale. Per installazione e offline pubblicare tutti i file su GitHub Pages via HTTPS. Testare su iOS e Android. I testi originali non sono stati revisionati; verificare anche i diritti delle immagini prima della pubblicazione. Non pubblicare APK o state.json: contengono metadati privati.
